@@ -1,0 +1,34 @@
+# Machine Learning
+
+## Definition
+Machine Learning is a branch of Artificial Intelligence that enables computers to learn from data and improve their performance without being explicitly programmed.
+
+## Types of Machine Learning
+
+1. Supervised Learning:
+Supervised Learning uses labeled data to train a model. The model learns from input data and their correct outputs.
+
+Example: Email spam detection.
+
+2. Unsupervised Learning:
+Unsupervised Learning uses unlabeled data to identify hidden patterns and groups.
+
+Example: Customer segmentation.
+
+3. Reinforcement Learning:
+Reinforcement Learning allows an agent to learn by interacting with an environment and receiving rewards or penalties.
+
+Example: Training a computer to play a game.
+
+## Applications
+- Healthcare diagnosis
+- Fraud detection
+- Recommendation systems
+- Image recognition
+- Weather prediction
+
+## Advantages
+- Automates decision-making.
+- Identifies patterns in large datasets.
+- Improves predictions using experience.
+- Helps solve complex problems.

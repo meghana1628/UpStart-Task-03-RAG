@@ -1,0 +1,24 @@
+# Python Programming
+
+## Definition
+Python is a high-level, interpreted programming language known for its simple syntax and readability.
+
+## Features of Python
+- Easy to learn and use.
+- Supports object-oriented programming.
+- Has a large collection of libraries.
+- Works on different operating systems.
+- Supports multiple programming paradigms.
+
+## Applications
+- Web development
+- Data analysis
+- Artificial Intelligence
+- Machine Learning
+- Automation
+
+## Popular Python Libraries
+1. NumPy: Used for numerical computing.
+2. Pandas: Used for data manipulation and analysis.
+3. Matplotlib: Used for data visualization.
+4. Scikit-learn: Used for machine learning.

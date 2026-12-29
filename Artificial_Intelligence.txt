@@ -1,0 +1,30 @@
+# Artificial Intelligence
+
+## Definition
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines that can perform tasks that normally require human intelligence.
+
+## Types of AI
+
+1. Narrow AI:
+Narrow AI is designed to perform a specific task.
+
+Example: Voice assistants and facial recognition.
+
+2. General AI:
+General AI refers to machines that can perform different intellectual tasks like humans. It remains a research goal.
+
+3. Super AI:
+Super AI is a theoretical concept in which machines would exceed human intelligence.
+
+## Applications
+- Virtual assistants
+- Self-driving vehicles
+- Healthcare systems
+- Robotics
+- Natural language processing
+
+## Advantages
+- Reduces human effort.
+- Automates repetitive tasks.
+- Processes large amounts of data.
+- Supports faster decision-making.
